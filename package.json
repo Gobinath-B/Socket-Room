@@ -10,7 +10,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "express": "^4.21.2",
+    "express": "^5.1.0",
     "path": "^0.12.7",
     "socket.io": "^4.8.1",
     "uuid": "^13.0.0"
